@@ -6,6 +6,10 @@ Mundo;
 Estrutura Narrativa;
 Gancho entre capítulos;
 
+# O que eu percebi
+
+Narrar do menor para o maior (personagem para mundo).
+
 # Chuck Palahniuk (o que eu notei)
 
 Descrever lugares de forma emotiva e como se tivessem personalidade, mas nunca de forma objetiva. Seja dramático, misterioso ou etc nas descrições;
