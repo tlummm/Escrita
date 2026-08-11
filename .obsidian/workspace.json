@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Estudo da Escrita/Geral/Esboço de Capítulos.md",
+                "file": "Estudo da Escrita/Geral/Treino/Engenharia Reversa/A Guerra dos Tronos - Prólogo.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Esboço de Capítulos"
+              "title": "A Guerra dos Tronos - Prólogo"
             }
           }
         ]
@@ -78,7 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 409.5
   },
   "right": {
     "id": "367ad066470bdddd",
@@ -185,8 +185,11 @@
   },
   "active": "f52e4331d422dba7",
   "lastOpenFiles": [
-    "Estudo da Escrita/Geral/Dicas.md",
+    "Estudo da Escrita/Geral/Treino/Engenharia Reversa",
     "Estudo da Escrita/Geral/Esboço de Capítulos.md",
+    "Estudo da Escrita/Geral/Treino/Engenharia Reversa/A Guerra dos Tronos - Prólogo.md",
+    "Estudo da Escrita/Geral/Treino",
+    "Estudo da Escrita/Geral/Dicas.md",
     "Estudo da Escrita/Geral/Fontes.md",
     "Estudo da Escrita/Estudo Solo/Sem título.md",
     "Estudo da Escrita/Geral/Peculiaridades.md",
@@ -202,7 +205,6 @@
     "Estudo da Escrita/Cursos/Como Escrever e Publicar um Livro/PDF/LEI+Nº+9.610,+DE+19+DE+FEVEREIRO+DE+1998.pdf",
     "Estudo da Escrita/Cursos/Como Escrever e Publicar um Livro/PDF/A+Queda+de+Hance+Kotton.pdf",
     "Obras/Dar Nome 2/Capítulo X - Título.odt",
-    "Obras/Dar Nome 2",
     "Cultura/Notas/2025.md",
     "Críticas/Pés Descalços/Pés Descalços.md",
     "Críticas/As Terras de Sangue/Sem Nome 1.md",
@@ -228,8 +230,6 @@
     "Cultura/Notas/Obras a ler.md",
     "Cultura/Webtoons/Tower of God 3.md",
     "Cultura/Webtoons/Tower of God 2.md",
-    "Cultura/Webtoons/Tower of God 1.md",
-    "Cultura/Jogos/Warcraft/Arqueologia.md",
-    "Cultura/Jogos/Warcraft/Conquistas.md"
+    "Cultura/Webtoons/Tower of God 1.md"
   ]
 }
